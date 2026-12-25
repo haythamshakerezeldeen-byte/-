@@ -1,0 +1,12 @@
+name: hst_legal_office
+publish_to: none
+version: 0.1.0+1
+environment: {sdk: ">=3.3.0 <4.0.0"}
+dependencies:
+  flutter: {sdk: flutter}
+  flutter_localizations: {sdk: flutter}
+  sqflite_sqlcipher: ^3.1.0
+  flutter_secure_storage: ^9.2.2
+  cryptography: ^2.7.0
+  path: ^1.9.0
+flutter: {uses-material-design: true}
